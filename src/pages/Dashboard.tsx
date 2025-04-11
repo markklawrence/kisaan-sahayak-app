@@ -1,4 +1,3 @@
-
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useAuth } from "@/contexts/AuthContext";
@@ -220,7 +219,7 @@ const Dashboard = () => {
                       <p className="text-xs text-gray-500">{marketPrices[index].location}</p>
                     </div>
                     <div className={`text-sm ${parseInt(marketPrices[index].change) > 0 ? 'text-green-600' : 'text-red-600'}`}>
-                      {marketPrices[index].change > 0 ? '+' : ''}{marketPrices[index].change}
+                      {parseInt(marketPrices[index].change) > 0 ? '+' : ''}{marketPrices[index].change}
                     </div>
                   </div>
                 </TabsContent>
