@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:16
+    container_name: kisaan-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: kisaan
+      POSTGRES_USER: kisaan
+      POSTGRES_PASSWORD: kisaan_dev_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - kisaan_pgdata:/var/lib/postgresql/data
+volumes:
+  kisaan_pgdata:
