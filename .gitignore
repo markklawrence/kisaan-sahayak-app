@@ -14,3 +14,9 @@ coverage/
 .DS_Store
 .idea/
 .vscode/
+
+# Local database files
+*.db
+*.sqlite3
+
+*.tsbuildinfo
