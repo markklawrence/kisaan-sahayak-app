@@ -85,23 +85,13 @@ Kisaan Sahayak brings these essential resources together in one platform, provid
 
 ## 🏗️ System Architecture
 
-The application follows a decoupled frontend-backend architecture.
+The application follows a decoupled frontend-backend architecture, with REST API communication between the React frontend and FastAPI backend.
 
-```mermaid
-flowchart TD
-    A["User"] --> B["React + TypeScript Frontend"]
-    B --> C["FastAPI Backend"]
-    C --> D["Authentication"]
-    C --> E["Agricultural Services"]
-    C --> F["AI Assistant"]
-    C --> G["External APIs"]
-    C --> H["SQLAlchemy ORM"]
-    H --> I[("PostgreSQL / SQLite")]
-    E --> J["Crop Advisory"]
-    E --> K["Soil Interpretation"]
-    E --> L["Mandi Prices"]
-    E --> M["Schemes & Reminders"]
-```
+![Kisaan Sahayak System Architecture](kisaan-sahayak-architecture.png)
+
+*System architecture illustrating the frontend, backend,
+agricultural services, external integrations, and database.*
+
 
 ---
 
